@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schmuckgarten — Deine Goldschmiede in Stolberg bei Aachen | Trauringe, Trauringkurse & Pferdehaarschmuck</title>
+    <meta name="description" content="Handgefertigte Trauringe aus Recycling-Gold, unvergessliche Trauringkurse und einzigartiger Pferdehaarschmuck. Goldschmiede Schmuckgarten in Stolberg bei Aachen — 5.0 Sterne bei 211+ Bewertungen.">
+    <meta name="keywords" content="Trauringe, Goldschmiede, Trauringkurs, Pferdehaarschmuck, Recycling Gold, Stolberg, Aachen, Eheringe selber schmieden">
+    <meta property="og:title" content="Schmuckgarten — Deine Goldschmiede in Stolberg bei Aachen">
+    <meta property="og:description" content="Handgefertigte Trauringe aus Recycling-Gold. 5.0 Sterne bei 211+ Bewertungen. Trauringkurse & Pferdehaarschmuck.">
+    <meta property="og:image" content="https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg">
+    <link rel="apple-touch-icon" href="https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* === RESET + VARIABLES === */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --gold: #C4973B;
+            --gold-light: #D4AF5C;
+            --gold-pale: #F0E6D3;
+            --gold-dark: #9C7A30;
+            --cream: #FAF6F0;
+            --cream-dark: #F2EBE0;
+            --dark: #1E1A16;
+            --brown: #3D3328;
+            --bronze: #8B6F47;
+            --text: #4A3F33;
+            --text-light: #7A6E60;
+            --white: #FFFDF9;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Outfit', system-ui, sans-serif;
+            --radius: 8px;
+            --radius-lg: 16px;
+            --shadow: 0 4px 24px rgba(30, 26, 22, 0.08);
+            --shadow-lg: 0 12px 48px rgba(30, 26, 22, 0.12);
+            --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* === HEADLINE SAFETY — PFLICHT === */
+        h1, h2, h3, h4, h5, h6,
+        .hero-title, .section-title, .headline,
+        [class*="title"], [class*="heading"] {
+            word-spacing: normal !important;
+            white-space: normal;
+            overflow-wrap: break-word;
+            text-rendering: optimizeLegibility;
+        }
+        h1 span, h2 span, h3 span,
+        .hero-title span, .section-title span {
+            display: inline;
+            word-spacing: normal;
+        }
+        .word-reveal span {
+            display: inline-block;
+            margin-right: 0.25em;
+        }
+        .word-reveal span:last-child {
+            margin-right: 0;
+        }
+        /* === ENDE HEADLINE SAFETY === */
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text);
+            background: var(--cream);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* === TYPOGRAPHY === */
+        h1, h2, h3, h4 {
+            font-family: var(--font-display);
+            color: var(--dark);
+            line-height: 1.2;
+            font-weight: 500;
+        }
+
+        h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+        h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+        h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+        h4 { font-size: clamp(1.1rem, 2vw, 1.4rem); }
+
+        .eyebrow {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .subline {
+            font-family: var(--font-body);
+            font-size: 1.05rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            max-width: 560px;
+            font-weight: 300;
+        }
+
+        /* === BUTTONS === */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.9rem 2rem;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-radius: 100px;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            letter-spacing: 0.02em;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(196, 151, 59, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 1.5px solid var(--gold);
+        }
+        .btn-outline:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--dark);
+        }
+        .btn-white:hover {
+            background: var(--cream);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        /* === CONTAINER === */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        /* === NAVIGATION === */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: var(--transition);
+            background: transparent;
+        }
+
+        .nav.scrolled {
+            background: rgba(30, 26, 22, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 0.6rem 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo img {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: rgba(255,255,255,0.85);
+            letter-spacing: 0.03em;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover { color: var(--gold-light); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .nav-cta {
+            padding: 0.6rem 1.5rem !important;
+            background: var(--gold) !important;
+            color: var(--white) !important;
+            border-radius: 100px !important;
+            font-weight: 500 !important;
+        }
+        .nav-cta::after { display: none !important; }
+        .nav-cta:hover {
+            background: var(--gold-light) !important;
+            transform: translateY(-1px);
+        }
+
+        .nav-phone {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: var(--gold-light);
+            font-weight: 500;
+            font-size: 0.85rem;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        /* === HERO === */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('https://schmuckgarten.de/wp-content/uploads/2022/08/header_02-solo.jpg') center/cover no-repeat;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                rgba(30, 26, 22, 0.55) 0%,
+                rgba(30, 26, 22, 0.4) 40%,
+                rgba(30, 26, 22, 0.7) 100%
+            );
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 2rem 1.5rem;
+            max-width: 800px;
+        }
+
+        .hero-eyebrow {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .hero-eyebrow::before,
+        .hero-eyebrow::after {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--gold-light);
+            opacity: 0.5;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-weight: 500;
+            margin-bottom: 1.25rem;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--gold-light);
+        }
+
+        .hero-sub {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.8);
+            font-weight: 300;
+            max-width: 540px;
+            margin: 0 auto 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-trust {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.7);
+            font-weight: 300;
+        }
+
+        .trust-item i { color: var(--gold-light); width: 16px; height: 16px; }
+
+        .trust-stars {
+            display: flex;
+            gap: 2px;
+        }
+        .trust-stars i { color: var(--gold-light); width: 14px; height: 14px; }
+
+        /* Organic gold shape decorations */
+        .hero-deco {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(196,151,59,0.15), transparent 70%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        .hero-deco-1 { width: 400px; height: 400px; top: -100px; right: -100px; }
+        .hero-deco-2 { width: 300px; height: 300px; bottom: -50px; left: -80px; }
+
+        /* === TRUST BAND === */
+        .trust-band {
+            background: var(--dark);
+            padding: 1.5rem 0;
+            border-bottom: 1px solid rgba(196,151,59,0.2);
+        }
+
+        .trust-band-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.85rem;
+            font-weight: 300;
+        }
+
+        .trust-badge i { color: var(--gold); width: 18px; height: 18px; }
+
+        .trust-badge strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        /* === IDENTIFICATION SECTION (Kennst du das?) === */
+        .identification {
+            background: var(--cream);
+        }
+
+        .identification .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto 3rem;
+        }
+
+        .pain-card {
+            background: var(--white);
+            padding: 1.75rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            border-left: 3px solid var(--gold);
+            transition: var(--transition);
+        }
+
+        .pain-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .pain-card p {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--brown);
+            line-height: 1.5;
+        }
+
+        .identification .resolve {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .resolve h3 {
+            color: var(--gold-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        /* === SERVICES SECTION === */
+        .services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            cursor: pointer;
+            group: true;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .service-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .service-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 30%, rgba(30,26,22,0.85) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2rem;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-card-overlay {
+            background: linear-gradient(180deg, transparent 20%, rgba(30,26,22,0.9) 100%);
+        }
+
+        .service-card-overlay .eyebrow {
+            color: var(--gold-light);
+            font-size: 0.7rem;
+        }
+
+        .service-card-overlay h3 {
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+
+        .service-card-overlay p {
+            color: rgba(255,255,255,0.75);
+            font-size: 0.9rem;
+            font-weight: 300;
+            line-height: 1.5;
+            margin-bottom: 1rem;
+        }
+
+        .service-card-overlay .card-link {
+            color: var(--gold-light);
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: var(--transition);
+        }
+
+        .service-card:hover .card-link {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* === SIGNATURE FEATURE: RING FINDER QUIZ === */
+        .quiz-section {
+            background: var(--dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quiz-section::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(196,151,59,0.08), transparent 70%);
+            pointer-events: none;
+        }
+
+        .quiz-wrapper {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .quiz-wrapper .eyebrow { color: var(--gold-light); }
+        .quiz-wrapper h2 { color: var(--white); margin-bottom: 0.75rem; }
+        .quiz-wrapper .subline { color: rgba(255,255,255,0.6); margin: 0 auto 2.5rem; }
+
+        .quiz-container {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(196,151,59,0.15);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .quiz-progress {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            justify-content: center;
+        }
+
+        .quiz-progress-dot {
+            width: 40px;
+            height: 3px;
+            border-radius: 2px;
+            background: rgba(255,255,255,0.15);
+            transition: var(--transition);
+        }
+
+        .quiz-progress-dot.active { background: var(--gold); }
+        .quiz-progress-dot.done { background: var(--gold-light); }
+
+        .quiz-question {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .quiz-option {
+            background: rgba(255,255,255,0.05);
+            border: 1.5px solid rgba(255,255,255,0.1);
+            border-radius: var(--radius);
+            padding: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            font-weight: 400;
+        }
+
+        .quiz-option:hover {
+            border-color: var(--gold);
+            background: rgba(196,151,59,0.1);
+            color: var(--white);
+        }
+
+        .quiz-option.selected {
+            border-color: var(--gold);
+            background: rgba(196,151,59,0.15);
+            color: var(--gold-light);
+        }
+
+        .quiz-option-icon {
+            font-size: 1.5rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .quiz-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .quiz-result {
+            display: none;
+            text-align: center;
+        }
+
+        .quiz-result h3 {
+            color: var(--gold-light);
+            font-size: 1.6rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-result p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        /* === ATMOSPHERE BAND === */
+        .atmo-band {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .atmo-band img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .atmo-band-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(30,26,22,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .atmo-band-content {
+            text-align: center;
+            color: var(--white);
+            max-width: 600px;
+            padding: 2rem;
+        }
+
+        .atmo-band-content h2 {
+            color: var(--white);
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .atmo-band-content p {
+            color: rgba(255,255,255,0.8);
+            font-weight: 300;
+        }
+
+        /* === TRAURINGKURS SECTION === */
+        .trauringkurs {
+            background: var(--cream);
+        }
+
+        .tk-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .tk-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .tk-images img {
+            border-radius: var(--radius-lg);
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .tk-images img:first-child {
+            grid-column: span 2;
+            height: 260px;
+        }
+
+        .tk-content .eyebrow { margin-bottom: 0.75rem; }
+        .tk-content h2 { margin-bottom: 1rem; }
+
+        .tk-content p {
+            margin-bottom: 1.25rem;
+            font-weight: 300;
+        }
+
+        .tk-features {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .tk-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        .tk-feature i {
+            color: var(--gold);
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .tk-feature span {
+            font-size: 0.95rem;
+            color: var(--text);
+            font-weight: 300;
+        }
+
+        /* === PFERDEHAAR SECTION === */
+        .pferdehaar {
+            background: var(--white);
+        }
+
+        .ph-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .ph-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .ph-gallery img {
+            border-radius: var(--radius-lg);
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+
+        /* === COUNTERS === */
+        .counter-section {
+            background: var(--dark);
+            padding: 4rem 0;
+        }
+
+        .counter-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .counter-item {
+            color: var(--white);
+        }
+
+        .counter-number {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            color: var(--gold-light);
+            font-weight: 600;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .counter-label {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.6);
+            font-weight: 300;
+        }
+
+        /* === TESTIMONIALS === */
+        .testimonials {
+            background: var(--cream);
+        }
+
+        .testimonial-slider {
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-card {
+            display: none;
+            padding: 2rem;
+        }
+
+        .testimonial-card.active {
+            display: block;
+        }
+
+        .testimonial-quote-icon {
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            opacity: 0.4;
+        }
+
+        .testimonial-text {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--brown);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-author {
+            font-family: var(--font-body);
+            font-weight: 500;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        .testimonial-source {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            font-weight: 300;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            margin-top: 0.25rem;
+        }
+
+        .testimonial-source i { color: var(--gold); width: 14px; height: 14px; }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--gold-pale);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .testimonial-dot.active {
+            background: var(--gold);
+            transform: scale(1.2);
+        }
+
+        .google-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gold-pale);
+        }
+
+        .google-badge span {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+
+        .google-badge strong {
+            color: var(--gold-dark);
+            font-weight: 600;
+        }
+
+        /* === ABOUT === */
+        .about {
+            background: var(--white);
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image-wrapper img {
+            border-radius: var(--radius-lg);
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .about-image-badge {
+            position: absolute;
+            bottom: -1rem;
+            right: -1rem;
+            background: var(--gold);
+            color: var(--white);
+            padding: 1rem 1.5rem;
+            border-radius: var(--radius-lg);
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-content h2 {
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+
+        .team-mini {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gold-pale);
+        }
+
+        .team-person {
+            text-align: center;
+        }
+
+        .team-person img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            margin-bottom: 0.5rem;
+            border: 2px solid var(--gold-pale);
+        }
+
+        .team-person strong {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--dark);
+        }
+
+        .team-person span {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            font-weight: 300;
+        }
+
+        /* === PROCESS === */
+        .process {
+            background: var(--cream);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+
+        .process-step::after {
+            content: '';
+            position: absolute;
+            top: 28px;
+            right: -1rem;
+            width: calc(100% - 56px);
+            height: 1px;
+            background: var(--gold-pale);
+        }
+
+        .process-step:last-child::after { display: none; }
+
+        .step-number {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--gold);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin: 0 auto 1rem;
+        }
+
+        .process-step h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .process-step p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 300;
+        }
+
+        /* === CTA BAND === */
+        .cta-band {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .cta-band h2 { color: var(--white); margin-bottom: 0.75rem; }
+        .cta-band p { color: rgba(255,255,255,0.85); font-weight: 300; max-width: 500px; margin: 0 auto 2rem; }
+
+        /* === CONTACT === */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h2 { margin-bottom: 1rem; }
+        .contact-info p { font-weight: 300; margin-bottom: 2rem; }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        .contact-detail i {
+            color: var(--gold);
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-detail strong {
+            display: block;
+            color: var(--dark);
+            font-size: 0.9rem;
+        }
+
+        .contact-detail span {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-weight: 300;
+        }
+
+        .contact-social {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .contact-social a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--gold-pale);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-dark);
+            transition: var(--transition);
+        }
+
+        .contact-social a:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .contact-form-wrapper {
+            background: var(--cream);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+        }
+
+        .contact-form-wrapper h3 { margin-bottom: 1.5rem; }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--brown);
+            margin-bottom: 0.4rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1.5px solid var(--gold-pale);
+            border-radius: var(--radius);
+            background: var(--white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--text);
+            transition: var(--transition);
+            -webkit-appearance: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(196,151,59,0.1);
+        }
+
+        .form-group textarea { resize: vertical; min-height: 100px; }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-submit {
+            margin-top: 1.5rem;
+        }
+
+        .form-submit .btn { width: 100%; justify-content: center; }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .form-success i { color: var(--gold); width: 48px; height: 48px; margin-bottom: 1rem; }
+        .form-success h3 { margin-bottom: 0.75rem; }
+        .form-success p { color: var(--text-light); font-weight: 300; }
+
+        /* === FOOTER === */
+        .footer {
+            background: var(--dark);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand img {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+            font-weight: 300;
+            line-height: 1.6;
+            max-width: 280px;
+        }
+
+        .footer-col h4 {
+            color: var(--gold-light);
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 1.25rem;
+        }
+
+        .footer-col a {
+            display: block;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+            font-weight: 300;
+            margin-bottom: 0.6rem;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover { color: var(--gold-light); }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,0.3);
+            font-size: 0.8rem;
+            font-weight: 300;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-legal a {
+            color: rgba(255,255,255,0.3);
+            font-size: 0.8rem;
+            font-weight: 300;
+        }
+
+        .footer-legal a:hover { color: var(--gold-light); }
+
+        /* === LEGAL OVERLAYS === */
+        .legal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(30,26,22,0.7);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .legal-overlay.active { display: flex; }
+
+        .legal-content {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            max-width: 800px;
+            width: 100%;
+            max-height: 80vh;
+            overflow-y: auto;
+            padding: 3rem;
+            position: relative;
+        }
+
+        .legal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--cream);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .legal-close:hover { background: var(--gold-pale); }
+
+        .legal-content h2 { margin-bottom: 1.5rem; }
+        .legal-content h3 { margin-top: 1.5rem; margin-bottom: 0.75rem; font-size: 1.1rem; }
+        .legal-content p { margin-bottom: 0.75rem; font-size: 0.9rem; font-weight: 300; line-height: 1.7; }
+
+        /* === COOKIE BANNER === */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 9998;
+            background: var(--dark);
+            padding: 1.25rem 2rem;
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(196,151,59,0.2);
+        }
+
+        .cookie-banner p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.85rem;
+            font-weight: 300;
+            max-width: 600px;
+        }
+
+        .cookie-banner p a {
+            color: var(--gold-light);
+            text-decoration: underline;
+        }
+
+        .cookie-buttons {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .cookie-btn {
+            padding: 0.6rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            border: none;
+            font-family: var(--font-body);
+            transition: var(--transition);
+        }
+
+        .cookie-accept { background: var(--gold); color: var(--white); }
+        .cookie-accept:hover { background: var(--gold-light); }
+        .cookie-decline { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); }
+        .cookie-decline:hover { background: rgba(255,255,255,0.15); }
+
+        /* === WHATSAPP FLOAT === */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 998;
+            width: 56px;
+            height: 56px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+        }
+
+        /* === ANIMATIONS === */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* === GRAIN OVERLAY === */
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9997;
+            opacity: 0.015;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+
+        /* === MOBILE === */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .nav-phone { display: none; }
+            .mobile-toggle { display: block; }
+
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(30,26,22,0.98);
+                padding: 1.5rem;
+                gap: 1rem;
+            }
+
+            .hero {
+                min-height: 100svh;
+            }
+
+            .hero h1 { font-size: 2rem; }
+            .hero-sub { font-size: 0.95rem; }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-buttons .btn { width: 100%; justify-content: center; max-width: 300px; }
+
+            .hero-trust { gap: 1rem; }
+
+            .trust-band-inner {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .pain-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .service-card { aspect-ratio: 2/3; }
+
+            .tk-layout,
+            .ph-layout,
+            .about-layout,
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-image-wrapper { order: -1; }
+
+            .counter-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+
+            .process-step::after { display: none; }
+
+            .form-row { grid-template-columns: 1fr; }
+
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+
+            .footer-brand { grid-column: span 2; }
+
+            .section { padding: 4rem 0; }
+
+            .quiz-options {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .atmo-band { height: 280px; }
+
+            .about-image-badge {
+                bottom: -0.5rem;
+                right: 0.5rem;
+                font-size: 0.9rem;
+                padding: 0.75rem 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .services-grid { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: 1fr; }
+            .footer-top { grid-template-columns: 1fr; }
+            .footer-brand { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+    <div class="container nav-inner">
+        <a href="#hero" class="nav-logo">
+            <img src="https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg" alt="Schmuckgarten Goldschmiede" width="160" height="44">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#trauringkurs">Trauringkurs</a></li>
+            <li><a href="#pferdehaar">Pferdehaarschmuck</a></li>
+            <li><a href="#ueber-uns">Ueber uns</a></li>
+            <li><a href="#kontakt" class="nav-cta">Termin vereinbaren</a></li>
+        </ul>
+        <a href="tel:024021022402" class="nav-phone">
+            <i data-lucide="phone" style="width:16px;height:16px"></i>
+            02402-1022402
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menue oeffnen">
+            <i data-lucide="menu" style="width:24px;height:24px"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-deco hero-deco-1"></div>
+    <div class="hero-deco hero-deco-2"></div>
+    <div class="hero-content">
+        <div class="hero-eyebrow">Goldschmiede in Stolberg bei Aachen</div>
+        <h1>Eure Ringe. <em>Eure Geschichte.</em> Von Hand geschmiedet.</h1>
+        <p class="hero-sub">Handgefertigte Trauringe aus Recycling-Gold, unvergessliche Trauringkurse und einzigartiger Pferdehaarschmuck — in unserem eigenen Atelier.</p>
+        <div class="hero-buttons">
+            <a href="#kontakt" class="btn btn-primary">Beratungstermin vereinbaren</a>
+            <a href="#ring-finder" class="btn btn-outline" style="border-color:rgba(255,255,255,0.4);color:rgba(255,255,255,0.9);">Welcher Ring passt zu euch?</a>
+        </div>
+        <div class="hero-trust">
+            <div class="trust-item">
+                <div class="trust-stars">
+                    <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                </div>
+                <span>5.0 bei 211+ Bewertungen</span>
+            </div>
+            <div class="trust-item">
+                <i data-lucide="recycle"></i>
+                <span>100% Recycling-Gold</span>
+            </div>
+            <div class="trust-item">
+                <i data-lucide="clock"></i>
+                <span>Fertigung in 1-2 Tagen</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST BAND -->
+<div class="trust-band">
+    <div class="container trust-band-inner">
+        <div class="trust-badge"><i data-lucide="award"></i> <span>RJC <strong>zertifiziert</strong></span></div>
+        <div class="trust-badge"><i data-lucide="hammer"></i> <span>Eigenes Atelier seit <strong>2004</strong></span></div>
+        <div class="trust-badge"><i data-lucide="leaf"></i> <span><strong>Recycling-Gold</strong> Standard</span></div>
+        <div class="trust-badge"><i data-lucide="heart-handshake"></i> <span>Nur <strong>1 Paar</strong> pro Kurs</span></div>
+    </div>
+</div>
+
+<!-- IDENTIFICATION -->
+<section class="section identification" id="identification">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Kennst du das?</span>
+            <h2>Trauringe kaufen fuehlt sich falsch an</h2>
+        </div>
+        <div class="pain-grid">
+            <div class="pain-card reveal reveal-delay-1">
+                <p>"Wir wollen keine Ringe von der Stange — aber wo finden wir etwas wirklich Besonderes?"</p>
+            </div>
+            <div class="pain-card reveal reveal-delay-2">
+                <p>"Die Preise beim Juwelier sind undurchsichtig. Was bezahlen wir eigentlich wofuer?"</p>
+            </div>
+            <div class="pain-card reveal reveal-delay-3">
+                <p>"Uns ist Nachhaltigkeit wichtig. Aber woher kommt das Gold in unseren Ringen?"</p>
+            </div>
+        </div>
+        <div class="resolve reveal">
+            <h3>Genau dafuer gibt es den Schmuckgarten.</h3>
+            <p class="subline" style="margin:0 auto;">Hier entstehen Trauringe mit Geschichte — aus Recycling-Gold, in eurem eigenen Tempo, mit euren eigenen Haenden wenn ihr wollt.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="leistungen">
+    <div class="container">
+        <div class="section-header reveal" style="text-align:center;margin-bottom:3rem;">
+            <span class="eyebrow">Was wir fuer euch tun</span>
+            <h2>Handwerk das man sieht und fuehlt</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal reveal-delay-1">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2024/10/IMG_0514-scaled.jpg" alt="Handgefertigte Trauringe aus Recycling-Gold vom Schmuckgarten" loading="lazy">
+                <div class="service-card-overlay">
+                    <span class="eyebrow">Herzstuck</span>
+                    <h3>Trauringe</h3>
+                    <p>Aus Recycling-Gold, in eurem Design, aus unserem Atelier. Jedes Paar ein Unikat.</p>
+                    <span class="card-link">Mehr erfahren <i data-lucide="arrow-right" style="width:16px;height:16px"></i></span>
+                </div>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2024/11/trauringkurse-header-schmal.jpg" alt="Trauringkurs im Schmuckgarten - Eheringe selber schmieden" loading="lazy">
+                <div class="service-card-overlay">
+                    <span class="eyebrow">Erlebnis</span>
+                    <h3>Trauringkurs</h3>
+                    <p>Schmiedet eure Eheringe selbst — unter professioneller Anleitung, nur ihr zwei.</p>
+                    <span class="card-link">Mehr erfahren <i data-lucide="arrow-right" style="width:16px;height:16px"></i></span>
+                </div>
+            </div>
+            <div class="service-card reveal reveal-delay-3">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2021/10/IMG_3411-1-scaled.jpg" alt="Pferdehaarschmuck in Gold vom Schmuckgarten" loading="lazy">
+                <div class="service-card-overlay">
+                    <span class="eyebrow">Einzigartig</span>
+                    <h3>Pferdehaarschmuck</h3>
+                    <p>Dein Pferd. Dein Schmuckstueck. Handgewebtes Pferdehaar in Silber, Gold oder Platin.</p>
+                    <span class="card-link">Mehr erfahren <i data-lucide="arrow-right" style="width:16px;height:16px"></i></span>
+                </div>
+            </div>
+            <div class="service-card reveal reveal-delay-4">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2023/01/IMG_2516-scaled.jpg" alt="Verlobungsringe vom Schmuckgarten" loading="lazy">
+                <div class="service-card-overlay">
+                    <span class="eyebrow">Der Anfang</span>
+                    <h3>Verlobungsringe</h3>
+                    <p>Fuer den Moment, der alles veraendert. Individuell gestaltet, perfekt gefertigt.</p>
+                    <span class="card-link">Mehr erfahren <i data-lucide="arrow-right" style="width:16px;height:16px"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SIGNATURE FEATURE: RING FINDER QUIZ -->
+<section class="section quiz-section" id="ring-finder">
+    <div class="container">
+        <div class="quiz-wrapper reveal">
+            <span class="eyebrow">Interaktiv</span>
+            <h2>Welcher Trauring passt zu euch?</h2>
+            <p class="subline">Findet in 4 kurzen Fragen heraus, welcher Stil und welches Material zu euch passt.</p>
+
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-progress" id="quizProgress">
+                    <div class="quiz-progress-dot active"></div>
+                    <div class="quiz-progress-dot"></div>
+                    <div class="quiz-progress-dot"></div>
+                    <div class="quiz-progress-dot"></div>
+                </div>
+
+                <!-- Step 1 -->
+                <div class="quiz-step" data-step="1">
+                    <div class="quiz-question">Was beschreibt euren Stil am besten?</div>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="klassisch" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">✨</span>
+                            Zeitlos klassisch
+                        </div>
+                        <div class="quiz-option" data-value="modern" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">◆</span>
+                            Modern minimalistisch
+                        </div>
+                        <div class="quiz-option" data-value="individuell" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🔥</span>
+                            Individuell anders
+                        </div>
+                        <div class="quiz-option" data-value="natuerlich" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🌿</span>
+                            Natuerlich organisch
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="quiz-step" data-step="2" style="display:none;">
+                    <div class="quiz-question">Welches Material spricht euch an?</div>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="gelbgold" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🟡</span>
+                            Gelbgold
+                        </div>
+                        <div class="quiz-option" data-value="rosegold" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🌸</span>
+                            Rosegold
+                        </div>
+                        <div class="quiz-option" data-value="weissgold" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">⚪</span>
+                            Weissgold / Platin
+                        </div>
+                        <div class="quiz-option" data-value="graugold" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🩶</span>
+                            Graugold / Tantal
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="quiz-step" data-step="3" style="display:none;">
+                    <div class="quiz-question">Was ist euch besonders wichtig?</div>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="nachhaltigkeit" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">♻️</span>
+                            Nachhaltigkeit
+                        </div>
+                        <div class="quiz-option" data-value="erlebnis" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">💍</span>
+                            Selbst schmieden
+                        </div>
+                        <div class="quiz-option" data-value="design" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🎨</span>
+                            Einzigartiges Design
+                        </div>
+                        <div class="quiz-option" data-value="schnell" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">⚡</span>
+                            Schnelle Fertigung
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="quiz-step" data-step="4" style="display:none;">
+                    <div class="quiz-question">Wie wollt ihr eure Ringe erhalten?</div>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="kurs" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🔨</span>
+                            Im Trauringkurs selbst schmieden
+                        </div>
+                        <div class="quiz-option" data-value="anfertigung" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">👨‍🎨</span>
+                            Vom Goldschmied anfertigen lassen
+                        </div>
+                        <div class="quiz-option" data-value="unsicher" onclick="selectOption(this)">
+                            <span class="quiz-option-icon">🤔</span>
+                            Noch unsicher — beraten lassen
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result -->
+                <div class="quiz-result" id="quizResult">
+                    <h3 id="resultTitle">Eure perfekte Wahl</h3>
+                    <p id="resultText">Basierend auf euren Antworten empfehlen wir euch ein persoenliches Beratungsgespraech.</p>
+                    <a href="#kontakt" class="btn btn-primary">Jetzt Beratungstermin anfragen</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ATMOSPHERE BAND -->
+<div class="atmo-band">
+    <img src="https://schmuckgarten.de/wp-content/uploads/2012/11/schmuckgarten-Goldschmiede-19.jpg" alt="Goldschmiede Werkstatt Schmuckgarten Stolberg" loading="lazy">
+    <div class="atmo-band-overlay">
+        <div class="atmo-band-content">
+            <h2>"Jeder Ring erzaehlt eine Geschichte — eure."</h2>
+            <p>Seit 2004 fertigen wir in unserem Atelier in Stolberg Schmuckstuecke, die ein Leben lang bleiben.</p>
+        </div>
+    </div>
+</div>
+
+<!-- TRAURINGKURS -->
+<section class="section trauringkurs" id="trauringkurs">
+    <div class="container">
+        <div class="tk-layout">
+            <div class="tk-images reveal">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2013/09/Traurinkurs-8.jpg" alt="Trauringe schleifen im Trauringkurs Schmuckgarten" loading="lazy">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2013/09/Traurinkurs-5.jpg" alt="Trauringrohlinge aus Gold" loading="lazy">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2013/09/Traurinkurs-16.jpg" alt="Fertige Trauringe aus dem Trauringkurs" loading="lazy">
+            </div>
+            <div class="tk-content reveal">
+                <span class="eyebrow">Euer unvergessliches Erlebnis</span>
+                <h2>Schmiedet eure Trauringe selbst</h2>
+                <p>Stellt euch vor: Ihr steht gemeinsam in einer echten Goldschmiede-Werkstatt und formt mit euren eigenen Haenden die Ringe, die ihr euch am schoensten Tag eures Lebens ansteckt.</p>
+                <p>Unter professioneller Anleitung von Goldschmied Achim entstehen in 4-5 Stunden fugenlose Eheringe aus dem Material eurer Wahl — begleitet von einer kompletten Fotodokumentation.</p>
+                <div class="tk-features">
+                    <div class="tk-feature"><i data-lucide="users"></i> <span>Nur ein Paerchen pro Kurs — volle Aufmerksamkeit</span></div>
+                    <div class="tk-feature"><i data-lucide="infinity"></i> <span>Fugenlose Ringe — die Symbolik der Endlosigkeit</span></div>
+                    <div class="tk-feature"><i data-lucide="camera"></i> <span>Fotodokumentation eures gesamten Kurses</span></div>
+                    <div class="tk-feature"><i data-lucide="gem"></i> <span>Lasergravur, Brillanten und mehr moeglich</span></div>
+                    <div class="tk-feature"><i data-lucide="recycle"></i> <span>Eigenes Altgold? Koennen wir einarbeiten</span></div>
+                </div>
+                <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem;">
+                    <a href="#kontakt" class="btn btn-primary">Kurs anfragen</a>
+                    <a href="https://schmuckgarten.de/trauring-konfigurator/#/configurator" target="_blank" class="btn btn-outline">Preis kalkulieren</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PFERDEHAARSCHMUCK -->
+<section class="section pferdehaar" id="pferdehaar">
+    <div class="container">
+        <div class="ph-layout">
+            <div class="tk-content reveal">
+                <span class="eyebrow">Einzigartig wie eure Bindung</span>
+                <h2>Pferdehaarschmuck — dein Pferd, immer bei dir</h2>
+                <p>Die Verbindung zu deinem Pferd ist einzigartig. Unser Pferdehaarschmuck macht sie tragbar — ein Stueck deines Lieblings, handgewebt in Silber, Gold oder Platin.</p>
+                <p>Schick uns einfach ein kleines Buendel Schweifhaare und wir fertigen dein persoenliches Schmuckstueck. Von Ringen ueber Anhaenger bis hin zu individuellen Kreationen.</p>
+                <div class="tk-features">
+                    <div class="tk-feature"><i data-lucide="hand-heart"></i> <span>Komplett handgewebt in unserer Goldschmiede</span></div>
+                    <div class="tk-feature"><i data-lucide="sparkles"></i> <span>Silber, Gold, Platin — auch mit Brillanten</span></div>
+                    <div class="tk-feature"><i data-lucide="truck"></i> <span>Haare per Post schicken — Beratung per Video</span></div>
+                </div>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top:1.5rem;">Pferdehaarschmuck anfragen</a>
+            </div>
+            <div class="ph-gallery reveal">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2021/10/Pferdehaarring-Falabella-Silber-poliert-2-scaled.jpg" alt="Pferdehaarring in Silber poliert" loading="lazy">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2021/10/IMG_3411-1-scaled.jpg" alt="Pferdehaarring in 585er Rosegold" loading="lazy">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2022/06/Pferdehaarring-Rosegold-mit-brillant-7.jpg" alt="Pferdehaarring Rosegold mit Brillant" loading="lazy">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2021/10/IMG_5022-scaled.jpg" alt="Pferdehaarring in 585er Gelbgold" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ANIMATED COUNTERS -->
+<section class="counter-section">
+    <div class="container">
+        <div class="counter-grid">
+            <div class="counter-item reveal">
+                <div class="counter-number" data-target="211">0</div>
+                <div class="counter-label">Google Bewertungen</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-1">
+                <div class="counter-number" data-target="5" data-decimal="true">0</div>
+                <div class="counter-label">Sterne Durchschnitt</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-2">
+                <div class="counter-number" data-target="20">0</div>
+                <div class="counter-label">Jahre Erfahrung</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-3">
+                <div class="counter-number" data-target="100" data-suffix="%">0</div>
+                <div class="counter-label">Recycling-Gold</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="bewertungen">
+    <div class="container">
+        <div class="section-header reveal" style="text-align:center;margin-bottom:3rem;">
+            <span class="eyebrow">Das sagen unsere Kunden</span>
+            <h2>211 Mal 5 Sterne — das spricht fuer sich</h2>
+        </div>
+        <div class="testimonial-slider reveal">
+            <div class="testimonial-card active">
+                <div class="testimonial-quote-icon"><i data-lucide="quote" style="width:36px;height:36px"></i></div>
+                <p class="testimonial-text">Wundervolle Ringe und ganz tolle Beratung. Wir haben unsere Ringe in einem Kurs gemeinsam mit Achim selbst geschmiedet — es war grossartig. Unbedingt zu empfehlen!</p>
+                <div class="testimonial-author">Sarah Le</div>
+                <div class="testimonial-source"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i> Google</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote-icon"><i data-lucide="quote" style="width:36px;height:36px"></i></div>
+                <p class="testimonial-text">Vom Erstgespraech ueber die Beratung bis hin zum eigentlichen Trauringschmieden hat man uns freundlich, unkompliziert und kompetent beraten. Hier stimmt einfach alles — ein tolles Erlebnis in einer wunderschoenen alten Goldschmiede Werkstatt.</p>
+                <div class="testimonial-author">Ess Ell</div>
+                <div class="testimonial-source"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i> Google</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote-icon"><i data-lucide="quote" style="width:36px;height:36px"></i></div>
+                <p class="testimonial-text">Toller Trauringkurs zum fairen Preis! Wir haben im Schmuckgarten unsere Trauringe aus eigenem Gold geschmiedet und sind voll und ganz zufrieden. Das Ergebnis ist wirklich toll geworden und traegt trotzdem unsere persoenliche Handschrift.</p>
+                <div class="testimonial-author">Cedric Hirschfeld</div>
+                <div class="testimonial-source"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i> Google</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote-icon"><i data-lucide="quote" style="width:36px;height:36px"></i></div>
+                <p class="testimonial-text">Absolute Herzensempfehlung! Wir haben den Trauringkurs gemacht und unsere Traumringe selbst hergestellt. Der Kurs war ein einmaliges Erlebnis und wurde professionell begleitet.</p>
+                <div class="testimonial-author">Sarah Henn</div>
+                <div class="testimonial-source"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i> Google</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote-icon"><i data-lucide="quote" style="width:36px;height:36px"></i></div>
+                <p class="testimonial-text">Wir haben vor Kurzem den Trauringkurs gemacht und haben dafuer Altgold von unseren Grosseltern verwendet. Der Kurs hat sehr viel Spass gemacht und war wirklich sehr informativ. Mit unseren Ringen sind wir uebergluecklich.</p>
+                <div class="testimonial-author">Kathi Alber</div>
+                <div class="testimonial-source"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i> Google</div>
+            </div>
+            <div class="testimonial-nav" id="testimonialNav"></div>
+            <div class="google-badge">
+                <span>Gesamtbewertung: <strong>5.0 von 5</strong> — basierend auf <strong>211+ Bewertungen</strong></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="ueber-uns">
+    <div class="container">
+        <div class="about-layout">
+            <div class="about-image-wrapper reveal">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2022/10/Thomas-Goebel-scaled.jpg" alt="Thomas Goebel - Inhaber und Goldschmied Schmuckgarten" loading="lazy">
+                <div class="about-image-badge">Seit 2004</div>
+            </div>
+            <div class="about-content reveal">
+                <span class="eyebrow">Der Mensch hinter dem Handwerk</span>
+                <h2>Thomas Goebel und sein Team</h2>
+                <p>Der Schmuckgarten ist eine traditionelle Goldschmiede in Stolberg bei Aachen. Seit 2004 verbinden wir alte Goldschmiedetechniken mit moderner Technik wie Laserschweissen, Lasergravuren und 3D-Konstruktionen.</p>
+                <p>Was uns antreibt? Der Moment, wenn ein Paar seine fertigen Ringe zum ersten Mal in den Haenden haelt. Die strahlenden Augen. Das Wissen, dass wir etwas geschaffen haben, das ein Leben lang bleibt.</p>
+                <p>Jedes Schmuckstueck wird in unserem eigenen Atelier gefertigt — kein Outsourcing, keine Massenproduktion. Nur ehrliches Handwerk.</p>
+                <div class="team-mini">
+                    <div class="team-person">
+                        <img src="https://schmuckgarten.de/wp-content/uploads/2022/10/Thomas-Goebel-scaled.jpg" alt="Thomas Goebel" loading="lazy">
+                        <strong>Thomas Goebel</strong>
+                        <span>Inhaber / Goldschmied</span>
+                    </div>
+                    <div class="team-person">
+                        <img src="https://schmuckgarten.de/wp-content/uploads/2022/10/Achim-Deubgen-1.jpg" alt="Achim Deubgen" loading="lazy">
+                        <strong>Achim Deubgen</strong>
+                        <span>Goldschmied</span>
+                    </div>
+                    <div class="team-person">
+                        <img src="https://schmuckgarten.de/wp-content/uploads/2022/10/Vera-Reinmold-1.jpg" alt="Vera Reinmold" loading="lazy">
+                        <strong>Vera Reinmold</strong>
+                        <span>Buerokauffrau</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process">
+    <div class="container">
+        <div class="section-header reveal" style="text-align:center;">
+            <span class="eyebrow">So einfach geht es</span>
+            <h2>Von der Idee zum fertigen Ring</h2>
+        </div>
+        <div class="process-steps">
+            <div class="process-step reveal reveal-delay-1">
+                <div class="step-number">1</div>
+                <h4>Termin vereinbaren</h4>
+                <p>Per Mail, Telefon oder Buchungstool — wir nehmen uns Zeit fuer euch.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-2">
+                <div class="step-number">2</div>
+                <h4>Beratung im Atelier</h4>
+                <p>Material, Design, Gravur — gemeinsam finden wir euren perfekten Ring.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-3">
+                <div class="step-number">3</div>
+                <h4>Fertigung</h4>
+                <p>Im Trauringkurs selbst schmieden oder vom Goldschmied anfertigen lassen.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-4">
+                <div class="step-number">4</div>
+                <h4>Euer Moment</h4>
+                <p>Ringe abholen, Glueck teilen. Mit Fotodokumentation als Erinnerung.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+    <div class="container">
+        <h2 class="reveal">Bereit fuer eure eigenen Ringe?</h2>
+        <p class="reveal">Vereinbart jetzt euer persoenliches Beratungsgespraech — unverbindlich und in entspannter Atmosphaere.</p>
+        <div class="reveal" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+            <a href="#kontakt" class="btn btn-white">Termin vereinbaren</a>
+            <a href="tel:024021022402" class="btn btn-outline" style="border-color:rgba(255,255,255,0.5);color:var(--white);">
+                <i data-lucide="phone" style="width:16px;height:16px"></i> Direkt anrufen
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section contact" id="kontakt">
+    <div class="container">
+        <div class="contact-layout">
+            <div class="contact-info reveal">
+                <span class="eyebrow">Kontakt</span>
+                <h2>Lass uns reden</h2>
+                <p>Ob Trauringe, Trauringkurs oder Pferdehaarschmuck — wir beraten euch gerne persoenlich. Vereinbart einfach einen Termin oder schreibt uns.</p>
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <strong>Goldschmiede Schmuckgarten</strong>
+                            <span>Breitgang 3, 52222 Stolberg</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <strong>Telefon</strong>
+                            <span><a href="tel:024021022402">02402-1022402</a></span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <strong>E-Mail</strong>
+                            <span><a href="mailto:info@schmuckgarten.de">info@schmuckgarten.de</a></span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-lucide="clock"></i>
+                        <div>
+                            <strong>Termine</strong>
+                            <span>Nach Vereinbarung — wir nehmen uns Zeit fuer euch</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <a href="https://www.facebook.com/Schmuckgarten" target="_blank" rel="noopener" aria-label="Schmuckgarten auf Facebook">
+                        <i data-lucide="facebook" style="width:20px;height:20px"></i>
+                    </a>
+                    <a href="https://www.instagram.com/goldschmiede_schmuckgarten/" target="_blank" rel="noopener" aria-label="Schmuckgarten auf Instagram">
+                        <i data-lucide="instagram" style="width:20px;height:20px"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper reveal">
+                <h3>Schreib uns eine Nachricht</h3>
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+                    <input type="hidden" name="subject" value="Neue Anfrage ueber schmuckgarten.de">
+                    <input type="hidden" name="from_name" value="Schmuckgarten Website">
+                    <input type="checkbox" name="botcheck" style="display:none!important">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Euer Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" name="email" required placeholder="eure@email.de">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">Interesse an</label>
+                        <select id="interest" name="interest">
+                            <option value="">Bitte waehlen...</option>
+                            <option value="Trauringe">Trauringe anfertigen lassen</option>
+                            <option value="Trauringkurs">Trauringkurs buchen</option>
+                            <option value="Pferdehaarschmuck">Pferdehaarschmuck</option>
+                            <option value="Verlobungsring">Verlobungsring</option>
+                            <option value="Sonstiges">Sonstiges</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nachricht</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Erzaehlt uns von euren Wuenschen..."></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">
+                            <i data-lucide="send" style="width:16px;height:16px"></i>
+                            Nachricht senden
+                        </button>
+                    </div>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <i data-lucide="check-circle"></i>
+                    <h3>Nachricht gesendet!</h3>
+                    <p>Danke fuer eure Nachricht. Wir melden uns zeitnah bei euch.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg" alt="Schmuckgarten Logo" width="180" height="56">
+                <p>Handgefertigter Schmuck aus Recycling-Gold. Goldschmiede Schmuckgarten — Inhaber Thomas Goebel. Stolberg bei Aachen.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Leistungen</h4>
+                <a href="#leistungen">Trauringe</a>
+                <a href="#trauringkurs">Trauringkurs</a>
+                <a href="#pferdehaar">Pferdehaarschmuck</a>
+                <a href="https://schmuckgarten.de/verlobungsringe/" target="_blank">Verlobungsringe</a>
+            </div>
+            <div class="footer-col">
+                <h4>Schmuckgarten</h4>
+                <a href="#ueber-uns">Ueber uns</a>
+                <a href="#bewertungen">Bewertungen</a>
+                <a href="https://schmuckgarten.de/trauring-konfigurator/#/configurator" target="_blank">Konfigurator</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <a href="tel:024021022402">02402-1022402</a>
+                <a href="mailto:info@schmuckgarten.de">info@schmuckgarten.de</a>
+                <a>Breitgang 3</a>
+                <a>52222 Stolberg</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Schmuckgarten — Goldschmiede Inhaber Thomas Goebel</p>
+            <div class="footer-legal">
+                <a href="#" onclick="openLegal('impressum');return false;">Impressum</a>
+                <a href="#" onclick="openLegal('datenschutz');return false;">Datenschutz</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/4924021022402" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp Nachricht senden">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- LEGAL: IMPRESSUM -->
+<div class="legal-overlay" id="impressum">
+    <div class="legal-content">
+        <button class="legal-close" onclick="closeLegal('impressum')"><i data-lucide="x" style="width:20px;height:20px"></i></button>
+        <h2>Impressum</h2>
+        <h3>Angaben gemaess §5 TMG</h3>
+        <p>Goldschmiede Schmuckgarten<br>Inhaber: Thomas Goebel<br>Breitgang 3<br>52222 Stolberg</p>
+        <h3>Kontakt</h3>
+        <p>Telefon: 02402-1022402<br>E-Mail: info@schmuckgarten.de</p>
+        <h3>Umsatzsteuer-Identifikationsnummer</h3>
+        <p>Umsatzsteuer-Identifikationsnummer gemaess §27a Umsatzsteuergesetz: [USt-IdNr. einfuegen]</p>
+        <h3>Verantwortlich fuer den Inhalt</h3>
+        <p>Thomas Goebel, Breitgang 3, 52222 Stolberg</p>
+        <h3>Streitschlichtung</h3>
+        <p>Die Europaeische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr/. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+        <h3>Haftung fuer Inhalte</h3>
+        <p>Als Diensteanbieter sind wir gemaess § 7 Abs.1 TMG fuer eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht unter der Verpflichtung, uebermittelte oder gespeicherte fremde Informationen zu ueberwachen.</p>
+    </div>
+</div>
+
+<!-- LEGAL: DATENSCHUTZ -->
+<div class="legal-overlay" id="datenschutz">
+    <div class="legal-content">
+        <button class="legal-close" onclick="closeLegal('datenschutz')"><i data-lucide="x" style="width:20px;height:20px"></i></button>
+        <h2>Datenschutzerklaerung</h2>
+        <h3>1. Datenschutz auf einen Blick</h3>
+        <p>Die folgenden Hinweise geben einen einfachen Ueberblick darueber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.</p>
+        <h3>2. Hosting</h3>
+        <p>Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert.</p>
+        <h3>3. Cloudflare</h3>
+        <p>Wir nutzen Cloudflare als CDN und Sicherheitsdienst. Cloudflare kann technisch notwendige Cookies setzen.</p>
+        <h3>4. Google Fonts</h3>
+        <p>Diese Seite nutzt Google Fonts. Die Google Fonts werden ueber einen Server von Google geladen, dabei kann Ihre IP-Adresse an Google uebertragen werden.</p>
+        <h3>5. Kontaktformular</h3>
+        <p>Das Kontaktformular nutzt Web3Forms zur Verarbeitung. Ihre Daten werden gemaess der Datenschutzrichtlinie von Web3Forms verarbeitet.</p>
+        <h3>6. Cookies</h3>
+        <p>Diese Website verwendet technisch notwendige Cookies. Tracking-Cookies werden nur nach Ihrer ausdruecklichen Einwilligung gesetzt.</p>
+        <h3>7. Ihre Rechte</h3>
+        <p>Sie haben das Recht auf Auskunft, Berichtigung, Loeschung, Einschraenkung der Verarbeitung, Datenuebertragbarkeit und Widerspruch. Kontaktieren Sie uns hierzu unter info@schmuckgarten.de.</p>
+    </div>
+</div>
+
+<!-- COOKIE BANNER -->
+<div class="cookie-banner" id="cookieBanner">
+    <p>Diese Website nutzt Cookies fuer ein optimales Erlebnis. <a href="#" onclick="openLegal('datenschutz');return false;">Mehr erfahren</a></p>
+    <div class="cookie-buttons">
+        <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Akzeptieren</button>
+        <button class="cookie-btn cookie-decline" onclick="declineCookies()">Nur notwendige</button>
+    </div>
+</div>
+
+<script>
+// === INITIALIZATION ===
+document.addEventListener('DOMContentLoaded', function() {
+    lucide.createIcons();
+    initNav();
+    initReveal();
+    initTestimonials();
+    initCounters();
+    initCookies();
+    initForm();
+
+    if (history.scrollRestoration) {
+        history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+});
+
+// === NAVIGATION ===
+function initNav() {
+    const nav = document.getElementById('nav');
+    const toggle = document.getElementById('mobileToggle');
+    const links = document.getElementById('navLinks');
+
+    window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    toggle.addEventListener('click', () => {
+        links.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            links.classList.remove('open');
+        });
+    });
+}
+
+// === SCROLL REVEALS ===
+function initReveal() {
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+}
+
+// === TESTIMONIAL SLIDER ===
+function initTestimonials() {
+    const cards = document.querySelectorAll('.testimonial-card');
+    const nav = document.getElementById('testimonialNav');
+    let current = 0;
+    let autoplay;
+
+    cards.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'testimonial-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Bewertung ' + (i + 1));
+        dot.addEventListener('click', () => goTo(i));
+        nav.appendChild(dot);
+    });
+
+    function goTo(index) {
+        cards[current].classList.remove('active');
+        nav.children[current].classList.remove('active');
+        current = index;
+        cards[current].classList.add('active');
+        nav.children[current].classList.add('active');
+    }
+
+    function next() { goTo((current + 1) % cards.length); }
+
+    autoplay = setInterval(next, 6000);
+
+    nav.addEventListener('click', () => {
+        clearInterval(autoplay);
+        autoplay = setInterval(next, 6000);
+    });
+}
+
+// === ANIMATED COUNTERS ===
+function initCounters() {
+    const counters = document.querySelectorAll('.counter-number');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounter(entry.target);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    counters.forEach(c => observer.observe(c));
+}
+
+function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const isDecimal = el.dataset.decimal === 'true';
+    const suffix = el.dataset.suffix || '';
+    const duration = 2000;
+    const startTime = performance.now();
+
+    function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = isDecimal ? (eased * target).toFixed(1) : Math.floor(eased * target);
+        el.textContent = current + suffix;
+        if (progress < 1) requestAnimationFrame(update);
+    }
+
+    requestAnimationFrame(update);
+}
+
+// === QUIZ ===
+let quizStep = 1;
+const quizAnswers = {};
+
+function selectOption(el) {
+    const step = el.closest('.quiz-step');
+    step.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+    el.classList.add('selected');
+
+    quizAnswers[quizStep] = el.dataset.value;
+
+    setTimeout(() => {
+        if (quizStep < 4) {
+            nextQuizStep();
+        } else {
+            showQuizResult();
+        }
+    }, 400);
+}
+
+function nextQuizStep() {
+    const current = document.querySelector(`.quiz-step[data-step="${quizStep}"]`);
+    quizStep++;
+    const next = document.querySelector(`.quiz-step[data-step="${quizStep}"]`);
+
+    current.style.display = 'none';
+    next.style.display = 'block';
+
+    updateProgress();
+}
+
+function updateProgress() {
+    const dots = document.querySelectorAll('.quiz-progress-dot');
+    dots.forEach((dot, i) => {
+        dot.classList.remove('active', 'done');
+        if (i < quizStep - 1) dot.classList.add('done');
+        if (i === quizStep - 1) dot.classList.add('active');
+    });
+}
+
+function showQuizResult() {
+    document.querySelectorAll('.quiz-step').forEach(s => s.style.display = 'none');
+    document.querySelector('.quiz-progress').style.display = 'none';
+
+    const result = document.getElementById('quizResult');
+    const title = document.getElementById('resultTitle');
+    const text = document.getElementById('resultText');
+
+    let titleText = 'Eure perfekte Wahl';
+    let bodyText = '';
+
+    if (quizAnswers[4] === 'kurs') {
+        titleText = 'Der Trauringkurs ist perfekt fuer euch!';
+        bodyText = 'Ihr wollt etwas Besonderes erleben und eure Ringe in ' + (quizAnswers[2] || 'eurem Wunschmaterial') + ' selbst schmieden. Vereinbart jetzt euren persoenlichen Kurstermin — nur ihr zwei, mit voller Betreuung.';
+    } else if (quizAnswers[4] === 'anfertigung') {
+        titleText = 'Individuelle Anfertigung — genau richtig!';
+        bodyText = 'Wir fertigen eure Traumringe in ' + (quizAnswers[2] || 'eurem Wunschmaterial') + ' mit viel Liebe zum Detail. In 1-2 Tagen koennen eure Ringe fertig sein. Erzaehlt uns von euren Wuenschen.';
+    } else {
+        titleText = 'Lasst euch von uns beraten!';
+        bodyText = 'Kein Problem — kommt einfach vorbei und wir finden gemeinsam heraus, was perfekt zu euch passt. Unverbindlich und in entspannter Atmosphaere.';
+    }
+
+    title.textContent = titleText;
+    text.textContent = bodyText;
+    result.style.display = 'block';
+}
+
+// === CONTACT FORM ===
+function initForm() {
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        const originalHTML = btn.innerHTML;
+        btn.innerHTML = '<span>Wird gesendet...</span>';
+        btn.disabled = true;
+
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form)
+            });
+
+            if (response.ok) {
+                form.style.display = 'none';
+                document.getElementById('formSuccess').style.display = 'block';
+            } else {
+                throw new Error('Form submission failed');
+            }
+        } catch (err) {
+            btn.innerHTML = originalHTML;
+            btn.disabled = false;
+            alert('Es gab ein Problem. Bitte versucht es erneut oder schreibt uns direkt an info@schmuckgarten.de');
+        }
+    });
+}
+
+// === LEGAL ===
+function openLegal(id) {
+    document.getElementById(id).classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeLegal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.legal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    });
+});
+
+// === COOKIES ===
+function initCookies() {
+    if (!localStorage.getItem('cookie-consent')) {
+        setTimeout(() => {
+            document.getElementById('cookieBanner').style.display = 'flex';
+        }, 2000);
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookie-consent', 'accepted');
+    document.getElementById('cookieBanner').style.display = 'none';
+    // Google Ads Consent — update when Ads ID is set
+    // if (typeof gtag !== 'undefined') {
+    //     gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted' });
+    // }
+}
+
+function declineCookies() {
+    localStorage.setItem('cookie-consent', 'declined');
+    document.getElementById('cookieBanner').style.display = 'none';
+}
+</script>
+
+<!-- Schema.org Markup -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Jeweler",
+    "name": "Goldschmiede Schmuckgarten",
+    "image": "https://schmuckgarten.de/wp-content/uploads/2022/08/Logo-Schuckgarten-weiss.svg",
+    "url": "https://schmuckgarten.de",
+    "telephone": "+4924021022402",
+    "email": "info@schmuckgarten.de",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Breitgang 3",
+        "addressLocality": "Stolberg",
+        "postalCode": "52222",
+        "addressCountry": "DE"
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "211"
+    },
+    "founder": {
+        "@type": "Person",
+        "name": "Thomas Goebel"
+    },
+    "foundingDate": "2004",
+    "description": "Handgefertigte Trauringe aus Recycling-Gold, Trauringkurse und Pferdehaarschmuck in Stolberg bei Aachen."
+}
+</script>
+
+</body>
+</html>
